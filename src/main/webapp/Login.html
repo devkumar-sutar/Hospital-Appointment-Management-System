@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Hospital Login</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+<style>
+
+/* =========================
+   BODY
+========================= */
+
+body{
+
+    margin: 0;
+    padding: 0;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background:
+    linear-gradient(rgba(11,61,145,0.75),
+    rgba(11,61,145,0.75)),
+    url('hospital.png');
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-card{
+
+    width: 100%;
+    max-width: 420px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    background: rgba(255,255,255,0.12);
+
+    backdrop-filter: blur(10px);
+
+    border: 1px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+
+    animation: fadeIn 1s ease;
+    
+    margin-top: 25px;
+
+/* =========================
+   HEADER
+========================= */
+
+.card-header{
+
+    background: transparent;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 30px 20px 15px;
+}
+
+.card-header h2{
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+}
+
+.card-header p{
+
+    color: #dbeafe;
+}
+
+/* =========================
+   BODY
+========================= */
+
+.card-body{
+
+    padding: 30px;
+}
+
+/* Labels */
+
+.form-label{
+
+    color: white;
+
+    font-weight: 500;
+}
+
+/* Inputs */
+
+.form-control{
+
+    height: 50px;
+
+    border-radius: 12px;
+
+    border: none;
+
+    padding-left: 15px;
+
+    background: rgba(255,255,255,0.9);
+}
+
+.form-control:focus{
+
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+
+    border: none;
+}
+
+/* =========================
+   REMEMBER / FORGOT
+========================= */
+
+.extra-links{
+
+    color: white;
+
+    font-size: 14px;
+}
+
+.register-link{
+
+    color: #FFD700;
+
+    text-decoration: none;
+
+    font-weight: 500;
+}
+
+.register-link:hover{
+
+    text-decoration: underline;
+
+    color: white;
+}
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.btn-login{
+
+    height: 50px;
+
+    border-radius: 12px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    background: #FFD700;
+
+    color: black;
+
+    border: none;
+
+    transition: 0.4s;
+}
+
+.btn-login:hover{
+
+    background: white;
+
+    transform: translateY(-2px);
+}
+
+/* =========================
+   REGISTER TEXT
+========================= */
+
+.register-text{
+
+    color: white;
+}
+
+/* =========================
+   ICON
+========================= */
+
+.login-icon{
+
+    font-size: 55px;
+
+    color: #FFD700;
+
+    margin-bottom: 10px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+@keyframes fadeIn{
+
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form action="login" method="post">
+
+<div class="card login-card">
+
+    <!-- Header -->
+    <div class="card-header">
+
+        <i class="bi bi-hospital login-icon"></i>
+
+        <h2>CityCare Hospital</h2>
+
+        <p>
+            Welcome Back
+        </p>
+
+    </div>
+
+    <!-- Body -->
+    <div class="card-body">
+
+        <!-- Email -->
+        <div class="mb-3">
+
+            <label class="form-label">
+
+                Email Address
+
+            </label>
+
+            <input type="email"
+                   name="email"
+                   class="form-control"
+                   placeholder="Enter Email"
+                   required>
+
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+
+            <label class="form-label">
+
+                Password
+
+            </label>
+
+            <input type="password"
+                   name="password"
+                   class="form-control"
+                   placeholder="Enter Password"
+                   required>
+
+        </div>
+
+        <!-- Remember + Forgot -->
+        <div class="d-flex justify-content-between mb-4 extra-links">
+
+            <div>
+
+                <input type="checkbox">
+
+                Remember Me
+
+            </div>
+
+            <a href="#" class="register-link">
+
+                Forgot Password?
+
+            </a>
+
+        </div>
+
+        <!-- Button -->
+        <div class="d-grid">
+
+            <button type="submit"
+                    class="btn btn-login">
+
+                Login
+
+            </button>
+
+        </div>
+
+        <!-- Register -->
+        <div class="text-center mt-4 register-text">
+
+            <p>
+
+                Don't have an account?
+
+                <a href="register"
+                   class="register-link">
+
+                    Register Here
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</form>
+
+</body>
+</html>
